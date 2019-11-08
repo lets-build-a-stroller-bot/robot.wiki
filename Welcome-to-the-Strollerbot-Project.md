@@ -1,5 +1,3 @@
-# Welcome to the StrollerBot Project!
-
 * What's this all about?
 * How can I get involved?
 * Organization
